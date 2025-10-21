@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.noteContainer{
+    /* border: 2px solid blue; */
+    height: 90%;
+    display: flex;
+    padding: 80px;
+}
+

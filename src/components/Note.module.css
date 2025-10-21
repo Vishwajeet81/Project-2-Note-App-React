@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.note {
+  /* border: 2px solid black; */
+  border-radius: 20px;
+  height: 100%;
+  width: 60%;
+  margin-left: 50px;
+}
+
+.title {
+  font-size: 40px;
+  background-color: rgba(19, 58, 143, 0.4);
+  border-radius: 10px;
+  border: 1px solid rgb(135, 131, 131);
+  padding: 10px;
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 1000;
+}
+
+.note_data {
+  margin-top: 10px;
+  border-radius: 20px;
+  border: 1px solid rgb(129, 123, 123);
+  font-size: 25px;
+  height: 61vh;
+  padding: 10px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  background-color: rgba(19, 58, 143, 0.4);
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
